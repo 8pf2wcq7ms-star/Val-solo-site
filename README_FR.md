@@ -1,4 +1,4 @@
-# Site ValBuddy
+# Site ValSolo
 
 Site statique hébergé sur GitHub Pages.
 
